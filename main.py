@@ -18,7 +18,7 @@ def main(page: ft.Page):
     def go(e):
         if state["s"] > 0 and inp.value.strip() == str(state["ans"]):
             state["ok"] += 1
-        state["s"] + = 1
+        state["s"] += 1
         a, b = random.randint(1, 10), random.randint(1, 10)
         state["ans"] = a + b
         txt.value = f"{a} + {b} = ?"

@@ -24,11 +24,11 @@ def main(page: ft.Page):
         txt.value = f"{a} + {b} = ?"
         inp.value = ""
         page.update()
-                step()
+        step()
 
     inp.on_submit = go
     btn = ft.Button(content="ОК", on_click=go)
-        state.update({"err": 0, "c": 0, "pts": 0, "d": 2, "cards": [], "nums": [], "ops": [], "sel": set()})
+    state.update({"err": 0, "c": 0, "pts": 0, "d": 2, "cards": [], "nums": [], "ops": [], "sel": set()})
     banner = ft.Text("", size=18, color=ft.Colors.AMBER_400)
     hud = ft.Text("")
     row = ft.Row(alignment=ft.MainAxisAlignment.CENTER)

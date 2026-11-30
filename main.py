@@ -6,7 +6,7 @@ def main(page: ft.Page):
     page.horizontal_alignment = ft.CrossAxisAlignment.CENTER
 
     st = {"s": 1, "ans": 0, "err": 0, "c": 0, "pts": 0, "d": 2, "cards": [], "nums": [], "ops": [], "sel": set()}
-    DB = {"Выкид": ("vykyd.jpg", 4), "Мало математик": ("malo.jpg", 5), "Чёрный Юмор": ("chyorni.jpg", 6), "Подарок": ("podarok.jpg", 4)}
+    DB = {"Выкид": ("vikyd.jpg", 4), "Мало математик": ("malo.jpg", 5), "Чёрный Юмор": ("chyorni.jpg", 6), "Подарок": ("podarok.jpg", 4)}
 
     ban = ft.Text("Ты. Открыл. БОЛЬШЕ ВОЗМОЖНОСТЕЙ!", size=18, weight="bold", color="amber400", visible=False)
     hud, info = ft.Text("", visible=False), ft.Text("")
